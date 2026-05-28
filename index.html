@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO -->
+  <title>Kerala Taekwondo — Official Website of Kerala State Taekwondo Association</title>
+  <meta name="description"
+    content="Welcome to the official website of the Kerala State Taekwondo Association. Find certified clubs, explore the belt ranking system, and register for training across Kerala.">
+  <meta name="keywords"
+    content="Kerala Taekwondo, KSTA, Taekwondo Kerala, Dojang, Belt Ranking, Club Directory, Martial Arts Kerala">
+  <meta name="author" content="Kerala State Taekwondo Association">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Kerala Taekwondo — Official Website">
+  <meta property="og:description"
+    content="Find certified Taekwondo clubs and training centers across Kerala. Join the state's premier martial arts association.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/hero-practitioner.jpg">
+
+  <!-- Favicon (inline SVG for portability) -->
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥋</text></svg>">
+
+  <!-- Google Fonts & Material Symbols -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Chivo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap"
+    rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+
+  <!-- =====================================================================
+       MOBILE DRAWER OVERLAY
+       ===================================================================== -->
+  <div class="drawer-overlay" id="drawerOverlay" aria-hidden="true" role="presentation"></div>
+
+  <!-- =====================================================================
+       MOBILE DRAWER
+       ===================================================================== -->
+  <nav class="drawer" id="mobileDrawer" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="drawer__header">
+      <span class="drawer__brand">KERALA TAEKWONDO</span>
+      <button class="drawer__close-btn" id="drawerCloseBtn" aria-label="Close navigation menu">
+        <span class="material-symbols-outlined" aria-hidden="true">close</span>
+      </button>
+    </div>
+    <ul class="drawer__nav" role="list">
+      <li><a class="drawer__nav-link drawer__nav-link--active" href="#hero" data-nav-link>
+          <span class="material-symbols-outlined" aria-hidden="true">home</span> Home
+        </a></li>
+      <li><a class="drawer__nav-link" href="#belt-ranking" data-nav-link>
+          <span class="material-symbols-outlined" aria-hidden="true">military_tech</span> Belt Ranking
+        </a></li>
+      <li><a class="drawer__nav-link" href="#club-directory" data-nav-link>
+          <span class="material-symbols-outlined" aria-hidden="true">location_on</span> Clubs
+        </a></li>
+      <li><a class="drawer__nav-link" href="#certification" data-nav-link>
+          <span class="material-symbols-outlined" aria-hidden="true">verified_user</span> Certification
+        </a></li>
+      <!-- <li><a class="drawer__nav-link" href="#contact" data-nav-link>
+        <span class="material-symbols-outlined" aria-hidden="true">mail</span> Contact
+      </a></li> -->
+    </ul>
+    <div class="drawer__footer">
+      <button class="btn btn--secondary" id="drawerRegisterBtn">Contact Us</button>
+    </div>
+  </nav>
+
+  <!-- =====================================================================
+       HEADER / TOP APP BAR
+       ===================================================================== -->
+  <header class="app-header" id="appHeader" role="banner">
+    <div class="container app-header__inner">
+      <!-- Brand -->
+      <a class="app-header__brand" href="#hero" aria-label="Kerala Taekwondo — Go to homepage">
+        <img class="app-header__logo" src="assets/logo.png" alt="Kerala State Taekwondo Association logo" width="44"
+          height="44">
+        <span class="app-header__title">KERALA TAEKWONDO</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="app-nav" id="desktopNav" aria-label="Primary navigation">
+        <a class="app-nav__link app-nav__link--active" href="#hero" data-nav-link>Home</a>
+        <a class="app-nav__link" href="#belt-ranking" data-nav-link>Belt Ranking</a>
+        <a class="app-nav__link" href="#club-directory" data-nav-link>Clubs</a>
+        <a class="app-nav__link" href="#certification" data-nav-link>Certification</a>
+        <!-- <a class="app-nav__link" href="#contact" data-nav-link>Contact</a> -->
+      </nav>
+
+      <!-- Header Action Buttons -->
+      <div class="app-header__actions">
+        <button class="btn btn--secondary btn--register-header" id="headerRegisterBtn">
+          Contact Us
+        </button>
+        <button class="app-header__menu-btn" id="menuBtn" aria-label="Open navigation menu" aria-expanded="false"
+          aria-controls="mobileDrawer">
+          <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       MAIN CONTENT
+       ===================================================================== -->
+  <main class="app-main" id="appMain">
+    <div class="container">
+
+      <!-- =================================================================
+           SECTION 1: HERO
+           ================================================================= -->
+      <section class="hero" id="hero" aria-labelledby="heroHeadline">
+
+        <!-- Text Content -->
+        <div class="hero__content reveal reveal--left">
+          <p class="hero__eyebrow" aria-label="Official State Association">
+            <span class="material-symbols-outlined" aria-hidden="true" style="font-size:24px;">verified</span>
+            Kerala State Taekwondo Association REGD NO: ER/406/07
+          </p>
+          <h1 class="hero__headline" id="heroHeadline">
+            Find Your <br>
+            <span class="hero__headline-accent">Dojang.</span>
+          </h1>
+          <p class="hero__description">
+            Discover certified martial arts excellence across Kerala. Join our community of dedicated practitioners and
+            find the perfect training environment to master your discipline.
+          </p>
+          <div class="hero__cta-group">
+            <a class="btn btn--primary btn--lg" href="#club-directory" id="heroFindClubBtn">
+              <span class="material-symbols-outlined" aria-hidden="true">explore</span>
+              Find a Club
+            </a>
+            <a class="btn btn--outline btn--lg" href="#belt-ranking" id="heroBeltBtn">
+              Belt Ranking
+            </a>
+          </div>
+
+          <!-- Stats -->
+          <div class="hero__stats" aria-label="Association statistics">
+            <div class="hero__stat">
+              <p class="hero__stat-number">14</p>
+              <p class="hero__stat-label">Districts</p>
+            </div>
+            <div class="hero__stat">
+              <p class="hero__stat-number">200+</p>
+              <p class="hero__stat-label">Certified Clubs</p>
+            </div>
+            <div class="hero__stat">
+              <p class="hero__stat-number">50K+</p>
+              <p class="hero__stat-label">Athletes</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Image -->
+        <div class="hero__image-wrap reveal reveal--right reveal--delay-2">
+          <img class="hero__image" src="assets/hero-practitioner.jpg"
+            alt="A Kerala Taekwondo practitioner executing a high kick in a traditional Dojang" loading="eager">
+          <div class="hero__image-overlay" aria-hidden="true"></div>
+        </div>
+
+      </section>
+
+      <!-- =================================================================
+           SECTION 2: BELT RANKING SYSTEM
+           ================================================================= -->
+      <section class="belt-ranking" id="belt-ranking" aria-labelledby="beltRankingTitle">
+
+        <header class="section-header reveal">
+          <p class="section-header__icon-label">
+            <span class="material-symbols-outlined" aria-hidden="true">military_tech</span>
+            Ranking System
+          </p>
+          <h2 class="section-header__title" id="beltRankingTitle">Official Belt Ranking System</h2>
+          <p class="section-header__subtitle">
+            The progression of skill and discipline recognized by the Kerala State Taekwondo Association.
+          </p>
+        </header>
+
+        <div class="belt-ranking__grid" id="beltRankingGrid" role="list">
+
+          <!-- White Belt -->
+          <article class="belt-card reveal reveal--delay-1" role="listitem" tabindex="0" data-belt="white"
+            aria-label="White Belt — 10th Geup. Click for details.">
+            <div class="belt-card__stripe belt-card__stripe--white" aria-hidden="true"></div>
+            <h3 class="belt-card__name">White Belt</h3>
+            <p class="belt-card__rank">10th Geup</p>
+            <p class="belt-card__desc">Signifies innocence, as that of the beginning student who has no previous
+              knowledge of Taekwondo.</p>
+          </article>
+
+          <!-- Yellow Belt -->
+          <article class="belt-card reveal reveal--delay-2" role="listitem" tabindex="0" data-belt="yellow"
+            aria-label="Yellow Belt — 8th Geup. Click for details.">
+            <div class="belt-card__stripe belt-card__stripe--yellow" aria-hidden="true"></div>
+            <h3 class="belt-card__name">Yellow Belt</h3>
+            <p class="belt-card__rank">8th Geup</p>
+            <p class="belt-card__desc">Signifies earth, from which a plant sprouts and takes root as the foundation is
+              laid.</p>
+          </article>
+
+          <!-- Green Belt -->
+          <article class="belt-card reveal reveal--delay-3" role="listitem" tabindex="0" data-belt="green"
+            aria-label="Green Belt — 6th Geup. Click for details.">
+            <div class="belt-card__stripe belt-card__stripe--green" aria-hidden="true"></div>
+            <h3 class="belt-card__name">Green Belt</h3>
+            <p class="belt-card__rank">6th Geup</p>
+            <p class="belt-card__desc">Signifies the plant's growth, as Taekwondo skills begin to develop and flourish.
+            </p>
+          </article>
+
+          <!-- Blue Belt -->
+          <article class="belt-card reveal reveal--delay-4" role="listitem" tabindex="0" data-belt="blue"
+            aria-label="Blue Belt — 4th Geup. Click for details.">
+            <div class="belt-card__stripe belt-card__stripe--blue" aria-hidden="true"></div>
+            <h3 class="belt-card__name">Blue Belt</h3>
+            <p class="belt-card__rank">4th Geup</p>
+            <p class="belt-card__desc">Signifies the heaven, towards which the plant matures into a towering, strong
+              tree.</p>
+          </article>
+
+          <!-- Red Belt -->
+          <article class="belt-card reveal reveal--delay-5" role="listitem" tabindex="0" data-belt="red"
+            aria-label="Red Belt — 2nd Geup. Click for details.">
+            <div class="belt-card__stripe belt-card__stripe--red" aria-hidden="true"></div>
+            <h3 class="belt-card__name">Red Belt</h3>
+            <p class="belt-card__rank">2nd Geup</p>
+            <p class="belt-card__desc">Signifies danger, cautioning the student to exercise control and warning the
+              opponent.</p>
+          </article>
+
+          <!-- Black Belt (Dan) — Full Width -->
+          <article class="belt-card belt-card--dan reveal reveal--delay-6" role="listitem"
+            aria-label="Black Belt — Dan ranks. Signifies mastery and proficiency in Taekwondo.">
+            <div class="dan-badge" aria-hidden="true">
+              <span class="dan-badge__text">DAN</span>
+            </div>
+            <div class="belt-card__content">
+              <h3 class="belt-card__name">Black Belt (Dan)</h3>
+              <p class="belt-card__rank"
+                style="font-size:var(--fs-label-md); color:var(--color-secondary); font-weight:700; letter-spacing:0.06em; text-transform:uppercase; margin-bottom:var(--space-4);">
+                1st – 9th Dan</p>
+              <p class="belt-card__desc">
+                Opposite of white — signifying the maturity and proficiency in Taekwondo. Also indicates the wearer's
+                imperviousness to darkness and fear. Dan ranks require rigorous testing and formal certification through
+                the Kerala State Taekwondo Association.
+              </p>
+            </div>
+          </article>
+
+        </div>
+
+      </section>
+
+      <!-- =================================================================
+           SECTION 3: AFFILIATED CLUBS DIRECTORY
+           ================================================================= -->
+      <section class="club-directory" id="club-directory" aria-labelledby="clubDirectoryTitle">
+
+        <!-- Toolbar -->
+        <div class="club-directory__toolbar">
+          <header class="section-header section-header--left" style="margin-bottom:0;">
+            <p class="section-header__icon-label">
+              <span class="material-symbols-outlined" aria-hidden="true">location_on</span>
+              Find a Club
+            </p>
+            <h2 class="section-header__title" id="clubDirectoryTitle" style="justify-content:flex-start;">
+              Affiliated Clubs Directory
+            </h2>
+            <p class="section-header__subtitle" style="margin-inline:0;">
+              Find a certified training center in your district.
+            </p>
+          </header>
+
+          <!-- Filters -->
+          <div class="club-directory__filters" role="search" aria-label="Filter clubs">
+            <!-- Search -->
+            <div class="search-input-wrap">
+              <span class="material-symbols-outlined" aria-hidden="true">search</span>
+              <input class="search-input" id="clubSearchInput" type="search" placeholder="Search clubs..."
+                aria-label="Search clubs by name" autocomplete="off">
+            </div>
+
+            <!-- District Filter -->
+            <div class="select-wrap">
+              <select class="filter-select" id="districtFilter" aria-label="Filter by district">
+                <option value="">All Districts</option>
+                <option value="Thiruvananthapuram">Thiruvananthapuram</option>
+                <option value="Ernakulam">Ernakulam</option>
+                <option value="Kozhikode">Kozhikode</option>
+                <option value="Thrissur">Thrissur</option>
+                <option value="Kollam">Kollam</option>
+                <option value="Palakkad">Palakkad</option>
+              </select>
+              <span class="material-symbols-outlined" aria-hidden="true">expand_more</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Club Cards Grid -->
+        <div class="club-directory__grid" id="clubGrid" role="list" aria-live="polite" aria-label="Clubs list">
+          <!-- Rendered dynamically by clubDirectory.js -->
+        </div>
+
+        <!-- Load More -->
+        <div class="club-directory__load-more">
+          <button class="btn--load-more" id="loadMoreBtn" aria-label="Load more clubs">
+            Load More Clubs
+          </button>
+        </div>
+
+      </section>
+
+      <!-- =================================================================
+           SECTION 4: COACH CERTIFICATION BANNER
+           ================================================================= -->
+      <section class="certification-banner reveal" id="certification" aria-labelledby="certificationTitle">
+        <div class="certification-banner__icon-wrap" aria-hidden="true">
+          <span class="material-symbols-outlined filled" aria-hidden="true">verified_user</span>
+        </div>
+        <div class="certification-banner__content">
+          <h2 class="certification-banner__title" id="certificationTitle">Coach Certification Program</h2>
+          <p class="certification-banner__desc">
+            Ensure your club operates at the highest standards. The Kerala State Taekwondo Association mandates that all
+            head instructors hold a valid State Coaching Certificate.
+          </p>
+          <a class="btn btn--secondary btn--lg" href="#contact" aria-label="View coach certification requirements">
+            View Requirements
+            <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </section>
+
+    </div><!-- /.container -->
+  </main>
+
+  <!-- =====================================================================
+       CONTACT BANNER
+       ===================================================================== -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="container" style="padding-block: var(--space-16);">
+      <div class="contact-banner reveal">
+        <div class="contact-banner__card">
+          <h2 class="contact-banner__title" id="contactTitle">Get in Touch</h2>
+
+          <address class="contact-items">
+            <!-- Address -->
+            <div class="contact-item">
+              <div class="contact-item__icon-wrap" aria-hidden="true">
+                <span class="material-symbols-outlined">location_on</span>
+              </div>
+              <div>
+                <p class="contact-item__label">Physical Address</p>
+                <p class="contact-item__value">Kerala State Taekwondo Association, Trivandrum</p>
+              </div>
+            </div>
+
+            <!-- Email -->
+            <div class="contact-item">
+              <div class="contact-item__icon-wrap" aria-hidden="true">
+                <span class="material-symbols-outlined">mail</span>
+              </div>
+              <div>
+                <p class="contact-item__label">Email</p>
+                <a class="contact-item__value" href="mailto:info@keralataekwondo.com">
+                  info@keralataekwondo.com
+                </a>
+              </div>
+            </div>
+
+            <!-- Phone -->
+            <div class="contact-item">
+              <div class="contact-item__icon-wrap" aria-hidden="true">
+                <span class="material-symbols-outlined">call</span>
+              </div>
+              <div>
+                <p class="contact-item__label">Phone</p>
+                <a class="contact-item__value" href="tel:+914712345678">+91 471 234 5678</a>
+              </div>
+            </div>
+          </address>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       FOOTER
+       ===================================================================== -->
+  <footer class="app-footer" role="contentinfo">
+    <div class="container">
+      <div class="app-footer__inner">
+        <!-- Brand Column -->
+        <div class="footer-brand">
+          <span class="footer-brand__name">KERALA TAEKWONDO</span>
+          <p class="footer-brand__desc">
+            &copy; 2024 Kerala State Taekwondo Association.<br>
+            Affiliated with Taekwondo Federation of India &amp; World Taekwondo.
+          </p>
+        </div>
+
+        <!-- Links: About -->
+        <nav class="footer-links" aria-label="About links">
+          <h3 class="footer-links__col-title">About</h3>
+          <ul class="footer-links__list" role="list">
+            <li><a class="footer-links__link" href="#">Affiliations</a></li>
+            <li><a class="footer-links__link" href="#">Executive Committee</a></li>
+            <li><a class="footer-links__link" href="#">History</a></li>
+          </ul>
+        </nav>
+
+        <!-- Links: Legal -->
+        <nav class="footer-links" aria-label="Legal links">
+          <h3 class="footer-links__col-title">Legal</h3>
+          <ul class="footer-links__list" role="list">
+            <li><a class="footer-links__link" href="#">Constitution</a></li>
+            <li><a class="footer-links__link" href="#">Anti-Doping Rules</a></li>
+            <li><a class="footer-links__link" href="#">Privacy Policy</a></li>
+          </ul>
+        </nav>
+
+        <!-- Links: Media -->
+        <nav class="footer-links" aria-label="Media links">
+          <h3 class="footer-links__col-title">Media</h3>
+          <ul class="footer-links__list" role="list">
+            <li><a class="footer-links__link" href="#">Gallery</a></li>
+            <li><a class="footer-links__link" href="#">Events</a></li>
+            <li><a class="footer-links__link" href="#">News</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =======================================================================
+       BELT DETAIL MODAL
+       ======================================================================= -->
+  <div class="belt-modal-overlay" id="beltModalOverlay" role="dialog" aria-modal="true" aria-labelledby="beltModalTitle"
+    aria-hidden="true">
+    <div class="belt-modal" id="beltModal">
+      <button class="belt-modal__close" id="beltModalClose" aria-label="Close belt detail">
+        <span class="material-symbols-outlined" aria-hidden="true">close</span>
+      </button>
+      <div class="belt-modal__stripe" id="beltModalStripe" aria-hidden="true"></div>
+      <h2 class="belt-modal__title" id="beltModalTitle"></h2>
+      <p class="belt-modal__geup" id="beltModalGeup"></p>
+      <p class="belt-modal__section-title">Meaning</p>
+      <p class="belt-modal__desc" id="beltModalDesc"></p>
+      <p class="belt-modal__section-title">Key Skills</p>
+      <div class="belt-modal__skills" id="beltModalSkills"></div>
+    </div>
+  </div>
+
+  <!-- Scripts (ES6 modules) -->
+  <script type="module" src="js/app.js"></script>
+
+</body>
+
+</html>
